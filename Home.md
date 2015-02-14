@@ -10,7 +10,7 @@ Using Encounter
 * [[Calculation Requirements|Calculation Requirements]]
 * [[Using Encounter, Sharpen and Xen|Using Encounter, Sharpen and Xen]]
 * [[Using JCounterpoise|Using JCounterpoise]]
-* Sample Data Output
+* [[Sample Data Output|Sample Data Output]]
 
 Background Theory
 -----------------
