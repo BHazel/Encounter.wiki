@@ -17,9 +17,3 @@ Background Theory
 
 * [[The Basis Set Superposition Error|The Basis Set Superposition Error]]
 * [[The Counterpoise Correction|The Counterpoise Correction]]
-
-Using the Source Code
----------------------
-
-* Building Documentation
-* Style Adherence Tools
