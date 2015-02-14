@@ -15,8 +15,8 @@ Using Encounter
 Background Theory
 -----------------
 
-* The Basis Set Superposition Error
-* The Counterpoise Correction
+* [[The Basis Set Superposition Error|The Basis Set Superposition Error]]
+* [[The Counterpoise Correction|The Counterpoise Correction]]
 
 Using the Source Code
 ---------------------
