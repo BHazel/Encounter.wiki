@@ -1,12 +1,12 @@
 Maintenance
-===========
+-----------
 
 * Getting Encounter
 * Installing Encounter
 * Uninstalling Encounter
 
 Using Encounter
-===============
+---------------
 
 * Calculation Requirements
 * Using Encounter, Sharpen, and Xen
@@ -16,13 +16,13 @@ Using Encounter
 * Sample Data Output
 
 Background Theory
-=================
+-----------------
 
 * The Basis Set Superposition Error
 * The Counterpoise Correction
 
 Using the Source Code
-=====================
+---------------------
 
 * Building Documentation
 * Style Adherence Tools
