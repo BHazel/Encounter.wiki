@@ -1,3 +1,5 @@
+**These build instructions are for the source code found in the _1.0-northocte_ directory.**
+
 C++/Qt _(Encounter)_
 --------------------
 
