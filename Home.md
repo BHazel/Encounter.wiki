@@ -7,11 +7,9 @@ Maintenance
 Using Encounter
 ---------------
 
-* Calculation Requirements
-* Using Encounter, Sharpen, and Xen
-* Using JCounterpoise
-  * Using JCounterpoise 1.0.x (Legacy)
-  * Using JCounterpoise 1.1.x (Legacy)
+* [[Calculation Requirements|Calculation Requirements]]
+* [[Using Encounter, Sharpen and Xen|Using Encounter, Sharpen and Xen]]
+* [[Using JCounterpoise|Using JCounterpoise]]
 * Sample Data Output
 
 Background Theory
