@@ -1,9 +1,8 @@
 Maintenance
 -----------
 
-* Getting Encounter
-* Installing Encounter
-* Uninstalling Encounter
+* [[Getting Encounter|Getting Encounter]]
+* [[Building Encounter|Building Encounter]]
 
 Using Encounter
 ---------------
